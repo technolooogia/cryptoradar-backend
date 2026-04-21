@@ -1,0 +1,20 @@
+{
+  "name": "cryptoradar-backend",
+  "version": "2.0.0",
+  "description": "CryptoRadar 24/7 backend — Binance scanner + Telegram alerts + prediction engine",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "better-sqlite3": "^9.4.3",
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
